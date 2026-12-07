@@ -43,6 +43,9 @@ function DownloadCard({ target }: { target: DownloadTarget }) {
           {available && target.version ? `Version ${target.version} · ` : ""}
           {target.requirements}
         </p>
+        {available && target.installNote && (
+          <p className="mx-auto mt-3 max-w-[340px] text-[12.5px] leading-[1.5] text-yd-text-3/90">{target.installNote}</p>
+        )}
       </div>
     </div>
   );
@@ -66,6 +69,14 @@ export function Download() {
           <p className="mx-auto mt-5 max-w-[520px] text-[17px] leading-[1.5] text-yd-text-2 md:text-[19px]">
             Get the app for your computer — Mac or Windows — and the app for your tablet. You need both.
           </p>
+          {site.releasePage && (
+            <p className="mt-4 text-[14px] text-yd-text-3">
+              Early test release.{" "}
+              <a href={site.releasePage} className="text-accent hover:underline" rel="noopener">
+                Release notes &amp; SHA-256 checksums
+              </a>
+            </p>
+          )}
         </Reveal>
 
         <div className="mt-14 grid gap-5 md:mt-20 lg:grid-cols-3">

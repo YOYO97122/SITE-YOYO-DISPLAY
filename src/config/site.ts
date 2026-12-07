@@ -17,7 +17,19 @@ export type DownloadTarget = {
   url: string | null;
   /** Version affichée sous le bouton, uniquement si `url` est renseignée. */
   version: string | null;
+  /** Conseil d'installation affiché sous le bouton (apps non signées). */
+  installNote?: string;
   cta: string;
+};
+
+/**
+ * Release GitHub hébergeant les fichiers (limite 2 Go/fichier, contrairement au dépôt).
+ * Créer la release avec le tag ci-dessous et y joindre les 3 fichiers de `partage/`.
+ */
+const release = {
+  version: "0.1.0",
+  base: "https://github.com/YOYO97122/SITE-YOYO-DISPLAY/releases/download/v0.1.0",
+  page: "https://github.com/YOYO97122/SITE-YOYO-DISPLAY/releases/tag/v0.1.0",
 };
 
 export type FaqItem = { question: string; answer: string | null };
@@ -29,6 +41,9 @@ export const site = {
     "YOYO DISPLAY turns your Android tablet into a second screen for your Mac or Windows PC. Install, connect, extend.",
   /** Domaine de production (sans slash final) — utilisé pour le SEO, sitemap et Open Graph. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yoyodisplay.com",
+
+  /** Page de la release (notes, empreintes SHA-256). */
+  releasePage: release.page as string | null,
 
   /** Adresse de contact. `null` = le lien Contact est masqué. */
   contactEmail: null as string | null,
@@ -48,8 +63,10 @@ export const site = {
       description:
         "The macOS app creates the extended display and streams it to your tablet. Install it once and it stays out of your way.",
       requirements: "Requires a Mac with Apple silicon and macOS 14 or later.",
-      url: null,
-      version: null,
+      url: `${release.base}/YOYO-DISPLAY-Mac-0.1.0.zip`,
+      version: `${release.version} (test build)`,
+      installNote:
+        "Not yet signed by Apple: unzip, move the app to Applications, then right-click it and choose Open the first time.",
       cta: "Download for Mac",
     },
     windows: {
@@ -58,8 +75,10 @@ export const site = {
       description:
         "The Windows app adds a real extra display to your PC and streams it to your tablet. Same app, same steps as on Mac.",
       requirements: "Requires Windows 10 or 11, 64-bit.",
-      url: null,
-      version: null,
+      url: `${release.base}/YOYO-DISPLAY-Windows-Setup-0.1.0.exe`,
+      version: `${release.version} (test build)`,
+      installNote:
+        "Not yet signed by Microsoft: if Windows SmartScreen appears, choose More info, then Run anyway.",
       cta: "Download for Windows",
     },
     android: {
@@ -68,8 +87,10 @@ export const site = {
       description:
         "The Android app turns your tablet into a crisp second screen for your Mac or PC. Open it, connect, and start working.",
       requirements: "Requires Android 8 or later.",
-      url: null,
-      version: null,
+      url: `${release.base}/YOYO-DISPLAY-Android-0.1.0.apk`,
+      version: `${release.version} (test build)`,
+      installNote:
+        "Install the APK on your tablet and allow installs from unknown sources when Android asks.",
       cta: "Download for Android",
     },
   } satisfies Record<string, DownloadTarget>,
