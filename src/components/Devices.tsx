@@ -75,7 +75,7 @@ export function Tablet({ src, alt = "", preload, sizes = "(max-width: 768px) 70v
         <div className="relative rounded-[3.9%/6.5%] bg-[#0a0a0c] p-[3%]">
           {/* Caméra frontale */}
           <div className="absolute left-1/2 top-[1.4%] h-[1.1%] w-[0.65%] min-h-[3px] min-w-[3px] -translate-x-1/2 rounded-full bg-[#1c2333]" />
-          <div className="relative aspect-[1944/1144] overflow-hidden rounded-[1.2%/2%] bg-yd-bg">
+          <div className="relative aspect-[5/3] overflow-hidden rounded-[1.2%/2%] bg-yd-bg">
             <Image src={src} alt={alt} fill sizes={sizes} preload={preload} className="object-cover" />
           </div>
         </div>

@@ -200,7 +200,7 @@ export function Compatibility() {
                     </div>
                   ) : (
                     <div className="w-[86%]">
-                      <Tablet src="/images/tablet-screen.png" alt="" sizes="300px" />
+                      <Tablet src="/images/tablet-app.png" alt="" sizes="300px" />
                     </div>
                   )}
                 </div>
@@ -295,7 +295,7 @@ const steps = [
     art: (
       <div className="flex h-full items-center justify-center px-6">
         <div className="w-full max-w-[360px] transition-transform duration-500 ease-yd group-hover:-translate-y-1">
-          <Tablet src="/images/tablet-found.png" alt="The Android app listing nearby computers with a Connect button" sizes="360px" />
+          <Tablet src="/images/tablet-app.png" alt="The real YOYO DISPLAY Android app listing the Macs found on Wi-Fi, with USB and manual connection options" sizes="360px" />
         </div>
       </div>
     ),
