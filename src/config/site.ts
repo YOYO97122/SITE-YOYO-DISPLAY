@@ -40,7 +40,7 @@ export const site = {
   description:
     "YOYO DISPLAY turns your Android tablet into a second screen for your Mac or Windows PC. Install, connect, extend.",
   /** Domaine de production (sans slash final) — utilisé pour le SEO, sitemap et Open Graph. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yoyodisplay.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://site-yoyo-display.vercel.app",
 
   /** Page de la release (notes, empreintes SHA-256). */
   releasePage: release.page as string | null,
