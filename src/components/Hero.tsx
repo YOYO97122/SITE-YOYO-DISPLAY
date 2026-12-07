@@ -77,7 +77,7 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1.2, delay: 0.3, ease }}
             >
-              <Laptop src="/images/mac-app.png" alt="YOYO DISPLAY for Mac showing a connected Galaxy Tab" preload sizes="(max-width: 768px) 72vw, 850px" />
+              <Laptop src="/images/mac-real.png" alt="The real YOYO DISPLAY app for Mac, showing the pairing code and display settings" preload sizes="(max-width: 768px) 72vw, 850px" />
             </motion.div>
           </motion.div>
 

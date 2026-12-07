@@ -142,8 +142,8 @@ export function Features() {
             <div className="relative min-h-[240px] bg-gradient-to-br from-[#191a3a] to-yd-bg md:min-h-[320px]">
               <div className="absolute bottom-0 left-6 right-0 top-6 overflow-hidden rounded-tl-2xl shadow-[0_20px_60px_rgba(0,0,0,0.5)] ring-1 ring-white/10 md:left-10 md:top-10">
                 <Image
-                  src="/images/mac-pin.png"
-                  alt="YOYO DISPLAY for Mac showing a 6-digit pairing code"
+                  src="/images/mac-real.png"
+                  alt="The real YOYO DISPLAY app for Mac, waiting for a tablet with a 6-digit pairing code"
                   fill
                   sizes="(max-width: 768px) 100vw, 540px"
                   className="object-cover object-left-top"
@@ -164,7 +164,7 @@ export function Features() {
 function MiniLaptop({ chip }: { chip: string }) {
   return (
     <div className="relative mx-auto w-[82%]">
-      <Laptop src="/images/mac-app.png" alt="" sizes="300px" />
+      <Laptop src="/images/mac-real.png" alt="" sizes="300px" />
       <span className="absolute left-1/2 top-[38%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-black/70 px-3 py-1 text-[12px] font-semibold tracking-wide text-white ring-1 ring-white/15 backdrop-blur">
         {chip}
       </span>
@@ -196,7 +196,7 @@ export function Compatibility() {
                     <MiniLaptop chip={d.detail} />
                   ) : d.kind === "pc" ? (
                     <div className="w-[80%]">
-                      <Monitor src="/images/mac-app.png" />
+                      <Monitor />
                     </div>
                   ) : (
                     <div className="w-[86%]">
@@ -308,7 +308,7 @@ const steps = [
       <div className="relative flex h-full items-center justify-center px-4">
         <div className="relative w-full max-w-[380px] transition-transform duration-500 ease-yd group-hover:-translate-y-1">
           <div className="w-[78%]">
-            <Laptop src="/images/mac-app.png" alt="" sizes="300px" />
+            <Laptop src="/images/mac-real.png" alt="" sizes="300px" />
           </div>
           <div className="absolute bottom-[10%] right-0 w-[46%]">
             <Tablet src="/images/tablet-screen.png" alt="" sizes="180px" />
