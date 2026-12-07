@@ -11,11 +11,12 @@ export const metadata: Metadata = {
   description: site.description,
   applicationName: site.name,
   keywords: [
-    "second screen",
-    "extended display",
+    "second écran",
+    "écran étendu",
+    "deuxième écran tablette",
     "Mac",
     "Windows",
-    "Android tablet",
+    "tablette Android",
     "MacBook Pro",
     "Samsung Galaxy Tab",
     "YOYO DISPLAY",
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
+    locale: "fr_FR",
     url: "/",
     siteName: site.name,
     title: `${site.name} — ${site.tagline}`,
@@ -46,13 +48,13 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en">
+    <html lang="fr">
       <body>
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:text-black"
         >
-          Skip to content
+          Aller au contenu
         </a>
         {children}
       </body>

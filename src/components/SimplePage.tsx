@@ -8,7 +8,7 @@ export function SimplePage({ title, children }: { title: string; children: React
     <>
       <header className="bg-black text-yd-text">
         <div className="mx-auto flex h-12 max-w-[1080px] items-center px-5 md:h-[52px]">
-          <Link href="/" aria-label="YOYO DISPLAY — home">
+          <Link href="/" aria-label="YOYO DISPLAY — accueil">
             <Logo />
           </Link>
         </div>
@@ -18,7 +18,7 @@ export function SimplePage({ title, children }: { title: string; children: React
           <h1 className="text-[40px] font-semibold tracking-[-0.02em] md:text-[56px]">{title}</h1>
           <div className="mt-8 space-y-5 text-[17px] leading-[1.6] text-mute">{children}</div>
           <Link href="/" className="mt-12 inline-block text-[17px] text-accent-strong hover:underline">
-            ‹ Back to YOYO DISPLAY
+            ‹ Retour à YOYO DISPLAY
           </Link>
         </article>
       </main>

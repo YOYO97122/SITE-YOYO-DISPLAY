@@ -54,7 +54,7 @@ export function Faq() {
       <div className="mx-auto max-w-[820px]">
         <Reveal className="text-center">
           <p className="text-[17px] font-semibold text-accent-strong">FAQ</p>
-          <h2 className="mt-3 text-[36px] font-semibold leading-[1.08] tracking-[-0.02em] md:text-[56px]">Questions? Answers.</h2>
+          <h2 className="mt-3 text-[36px] font-semibold leading-[1.08] tracking-[-0.02em] md:text-[56px]">Des questions ? Des réponses.</h2>
         </Reveal>
         <Reveal delay={0.08}>
           <ul className="mt-12 border-t border-black/10 md:mt-16">

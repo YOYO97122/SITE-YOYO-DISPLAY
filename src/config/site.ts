@@ -36,9 +36,9 @@ export type FaqItem = { question: string; answer: string | null };
 
 export const site = {
   name: "YOYO DISPLAY",
-  tagline: "Your workspace, expanded.",
+  tagline: "Votre bureau, en plus grand.",
   description:
-    "YOYO DISPLAY turns your Android tablet into a second screen for your Mac or Windows PC. Install, connect, extend.",
+    "YOYO DISPLAY transforme votre tablette Android en second écran pour votre Mac ou votre PC Windows. Installez, connectez, étendez.",
   /** Domaine de production (sans slash final) — utilisé pour le SEO, sitemap et Open Graph. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://site-yoyo-display.vercel.app",
 
@@ -49,57 +49,57 @@ export const site = {
   contactEmail: null as string | null,
 
   nav: [
-    { label: "Overview", href: "#overview" },
-    { label: "Features", href: "#features" },
-    { label: "How it works", href: "#how-it-works" },
-    { label: "Compatibility", href: "#compatibility" },
+    { label: "Présentation", href: "#presentation" },
+    { label: "Fonctionnalités", href: "#fonctionnalites" },
+    { label: "Fonctionnement", href: "#fonctionnement" },
+    { label: "Compatibilité", href: "#compatibilite" },
     { label: "FAQ", href: "#faq" },
   ],
 
   downloads: {
     mac: {
-      title: "YOYO DISPLAY for Mac",
+      title: "YOYO DISPLAY pour Mac",
       platform: "mac",
       description:
-        "The macOS app creates the extended display and streams it to your tablet. Install it once and it stays out of your way.",
-      requirements: "Requires a Mac with Apple silicon and macOS 14 or later.",
+        "L'app macOS crée l'écran étendu et l'envoie vers votre tablette. Installez-la une fois, elle se fait oublier.",
+      requirements: "Nécessite un Mac Apple silicon et macOS 14 ou plus récent.",
       url: `${release.base}/YOYO-DISPLAY-Mac-0.1.0.zip`,
-      version: `${release.version} (test build)`,
+      version: `${release.version} (version de test)`,
       installNote:
-        "Not yet signed by Apple: unzip, move the app to Applications, then right-click it and choose Open the first time.",
-      cta: "Download for Mac",
+        "Pas encore signée par Apple : décompressez, glissez l'app dans Applications, puis faites clic droit → Ouvrir la première fois.",
+      cta: "Télécharger pour Mac",
     },
     windows: {
-      title: "YOYO DISPLAY for Windows",
+      title: "YOYO DISPLAY pour Windows",
       platform: "windows",
       description:
-        "The Windows app adds a real extra display to your PC and streams it to your tablet. Same app, same steps as on Mac.",
-      requirements: "Requires Windows 10 or 11, 64-bit.",
+        "L'app Windows ajoute un véritable écran supplémentaire à votre PC et l'envoie vers votre tablette. Mêmes étapes que sur Mac.",
+      requirements: "Nécessite Windows 10 ou 11, 64 bits.",
       url: `${release.base}/YOYO-DISPLAY-Windows-Setup-0.1.0.exe`,
-      version: `${release.version} (test build)`,
+      version: `${release.version} (version de test)`,
       installNote:
-        "Not yet signed by Microsoft: if Windows SmartScreen appears, choose More info, then Run anyway.",
-      cta: "Download for Windows",
+        "Pas encore signée par Microsoft : si Windows SmartScreen s'affiche, choisissez Informations complémentaires, puis Exécuter quand même.",
+      cta: "Télécharger pour Windows",
     },
     android: {
-      title: "YOYO DISPLAY for Android",
+      title: "YOYO DISPLAY pour Android",
       platform: "android",
       description:
-        "The Android app turns your tablet into a crisp second screen for your Mac or PC. Open it, connect, and start working.",
-      requirements: "Requires Android 8 or later.",
+        "L'app Android fait de votre tablette un second écran net pour votre Mac ou votre PC. Ouvrez-la, connectez-vous, c'est parti.",
+      requirements: "Nécessite Android 8 ou plus récent.",
       url: `${release.base}/YOYO-DISPLAY-Android-0.1.0.apk`,
-      version: `${release.version} (test build)`,
+      version: `${release.version} (version de test)`,
       installNote:
-        "Install the APK on your tablet and allow installs from unknown sources when Android asks.",
-      cta: "Download for Android",
+        "Installez l'APK sur la tablette et autorisez les sources inconnues si Android le demande.",
+      cta: "Télécharger pour Android",
     },
   } satisfies Record<string, DownloadTarget>,
 
   /** Configuration minimale annoncée (source : partage/LISEZ-MOI.txt de l'app). */
   requirements: {
-    mac: "Apple silicon (M1 or later) · macOS 14 or later",
-    windows: "Windows 10 or 11 · 64-bit",
-    android: "Android 8 or later",
+    mac: "Apple silicon (M1 ou plus récent) · macOS 14 ou plus récent",
+    windows: "Windows 10 ou 11 · 64 bits",
+    android: "Android 8 ou plus récent",
   },
 
   /** Appareils réellement testés. N'ajoutez rien qui n'a pas été vérifié. */
@@ -107,56 +107,56 @@ export const site = {
     { name: "MacBook Pro", detail: "Apple M3", kind: "mac" as const },
     { name: "MacBook Pro", detail: "Apple M4", kind: "mac" as const },
     // Source : docs/windows/PHASE3_APP.md — vérifié sur un PC avec GeForce GTX 1650 (AMD/Intel non testés).
-    { name: "Windows PC", detail: "NVIDIA GeForce GTX 1650", kind: "pc" as const },
-    { name: "Samsung Galaxy Tab", detail: "Android tablet", kind: "tablet" as const },
+    { name: "PC Windows", detail: "NVIDIA GeForce GTX 1650", kind: "pc" as const },
+    { name: "Samsung Galaxy Tab", detail: "Tablette Android", kind: "tablet" as const },
   ],
 
   faq: [
     {
-      question: "What is YOYO DISPLAY?",
+      question: "Qu'est-ce que YOYO DISPLAY ?",
       answer:
-        "YOYO DISPLAY turns your Android tablet into an extended display for your computer. Install the app on your Mac or Windows PC, and the companion app on your tablet.",
+        "YOYO DISPLAY transforme votre tablette Android en écran étendu pour votre ordinateur. Installez l'app sur votre Mac ou votre PC Windows, et l'app compagnon sur votre tablette.",
     },
     {
-      question: "How does it work?",
+      question: "Comment ça marche ?",
       answer:
-        "Install YOYO DISPLAY on your Mac or PC, open the Android app on your tablet and connect the two. Your computer then sees the tablet as an additional screen you can drag windows onto.",
+        "Installez YOYO DISPLAY sur votre Mac ou votre PC, ouvrez l'app Android sur la tablette et connectez les deux. Votre ordinateur voit alors la tablette comme un écran supplémentaire sur lequel glisser vos fenêtres.",
     },
     {
-      question: "Which Macs are compatible?",
+      question: "Quels Mac sont compatibles ?",
       answer:
-        "YOYO DISPLAY has been tested on MacBook Pro with Apple M3 and Apple M4. Other Macs have not been tested yet.",
+        "YOYO DISPLAY a été testé sur MacBook Pro avec puce Apple M3 et Apple M4. Les autres Mac n'ont pas encore été testés.",
     },
     {
-      question: "Which Windows PCs are compatible?",
+      question: "Quels PC Windows sont compatibles ?",
       answer:
-        "YOYO DISPLAY for Windows requires Windows 10 or 11 (64-bit). It has been tested on a PC with NVIDIA GeForce GTX 1650 graphics. PCs with AMD or Intel graphics have not been tested yet.",
+        "YOYO DISPLAY pour Windows nécessite Windows 10 ou 11 (64 bits). Il a été testé sur un PC équipé d'une carte graphique NVIDIA GeForce GTX 1650. Les PC avec carte graphique AMD ou Intel n'ont pas encore été testés.",
     },
     {
-      question: "Which Android tablets are compatible?",
+      question: "Quelles tablettes Android sont compatibles ?",
       answer:
-        "YOYO DISPLAY has been tested on Samsung Galaxy Tab. Other Android tablets have not been tested yet.",
+        "YOYO DISPLAY a été testé sur Samsung Galaxy Tab. Les autres tablettes Android n'ont pas encore été testées.",
     },
     {
-      question: "Can I connect using Wi-Fi?",
+      question: "Puis-je me connecter en Wi-Fi ?",
       answer:
-        "Yes. Put your computer and your tablet on the same Wi-Fi network: your computer appears in the tablet app. Tap Connect, then enter the 6-digit code shown on your Mac or PC. A paired tablet reconnects without a code.",
+        "Oui. Placez l'ordinateur et la tablette sur le même réseau Wi-Fi : l'ordinateur apparaît dans l'app de la tablette. Touchez Connecter, puis saisissez le code à 6 chiffres affiché sur votre Mac ou votre PC. Une tablette déjà appairée se reconnecte sans code.",
     },
     {
-      question: "Can I connect using USB?",
+      question: "Puis-je me connecter en USB ?",
       answer:
-        "Yes — and USB gives the lowest latency. Enable USB debugging in the tablet's developer options, plug in the cable, turn on USB connection in the Mac or Windows app, then tap Connect via USB on the tablet.",
+        "Oui, et l'USB offre la latence la plus faible. Activez le débogage USB dans les options pour les développeurs de la tablette, branchez le câble, activez la connexion USB dans l'app Mac ou Windows, puis touchez « Connecter en USB » sur la tablette.",
     },
     {
       // Source : protocol/PROTOCOL.md (TCP local + Bonjour, ou USB via adb). À confirmer.
-      question: "Does it require an Internet connection?",
+      question: "Faut-il une connexion Internet ?",
       answer:
-        "The connection itself is local: your computer and tablet talk to each other directly over your Wi-Fi network or a USB cable.",
+        "La connexion elle-même est locale : l'ordinateur et la tablette communiquent directement par votre réseau Wi-Fi ou par un câble USB.",
     },
     // Réponse à compléter dès qu'elle est confirmée :
-    { question: "Is there a subscription?", answer: null },
+    { question: "Y a-t-il un abonnement ?", answer: null },
   ] satisfies FaqItem[],
 
   faqPendingAnswer:
-    "We'll publish the details on this with the first public release.",
+    "Les détails seront publiés avec la première version publique.",
 } as const;

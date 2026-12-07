@@ -39,7 +39,7 @@ export function Hero() {
           transition={{ duration: 0.9, delay: 0.08, ease }}
           className="mt-3 text-balance text-[44px] font-semibold leading-[1.05] tracking-[-0.025em] sm:text-[64px] md:text-[80px]"
         >
-          Your workspace, <span className="text-gradient">expanded.</span>
+          Votre bureau, <span className="text-gradient">en plus grand.</span>
         </motion.h1>
         <motion.p
           initial={{ opacity: 0, y: 18 }}
@@ -47,7 +47,7 @@ export function Hero() {
           transition={{ duration: 0.9, delay: 0.16, ease }}
           className="mx-auto mt-5 max-w-[560px] text-pretty text-[19px] leading-[1.4] text-yd-text-2 md:text-[23px]"
         >
-          Turn your Android tablet into a second screen for your Mac or Windows PC.
+          Transformez votre tablette Android en second écran pour votre Mac ou votre PC Windows.
         </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 18 }}
@@ -56,13 +56,13 @@ export function Hero() {
           className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-7"
         >
           <a
-            href="#download"
+            href="#telechargement"
             className="inline-flex min-h-11 items-center rounded-full bg-accent-strong px-6 text-[17px] font-medium text-white shadow-[0_8px_30px_-8px_rgba(58,104,224,0.8)] transition-[background-color,transform,box-shadow] duration-200 hover:bg-accent-hover hover:shadow-[0_10px_40px_-6px_rgba(58,104,224,0.9)] active:scale-[0.97]"
           >
-            Download
+            Télécharger
           </a>
-          <a href="#how-it-works" className="group inline-flex min-h-11 items-center gap-1 text-[17px] text-accent transition-colors hover:text-[#7ea4ff]">
-            See how it works
+          <a href="#fonctionnement" className="group inline-flex min-h-11 items-center gap-1 text-[17px] text-accent transition-colors hover:text-[#7ea4ff]">
+            Voir comment ça marche
             <ArrowIcon className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
           </a>
         </motion.div>
@@ -77,7 +77,7 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1.2, delay: 0.3, ease }}
             >
-              <Laptop src="/images/mac-real.png" alt="The real YOYO DISPLAY app for Mac, showing the pairing code and display settings" preload sizes="(max-width: 768px) 72vw, 850px" />
+              <Laptop src="/images/mac-real.png" alt="La vraie app YOYO DISPLAY pour Mac, avec le code d'appairage et les réglages d'affichage" preload sizes="(max-width: 768px) 72vw, 850px" />
             </motion.div>
           </motion.div>
 
@@ -87,7 +87,7 @@ export function Hero() {
               animate={{ opacity: 1, x: 0, scale: 1 }}
               transition={{ duration: 1.4, delay: 0.75, ease }}
             >
-              <Tablet src="/images/tablet-screen.png" alt="An Android tablet used as an extended display for a Mac, showing two app windows" preload sizes="(max-width: 768px) 45vw, 520px" />
+              <Tablet src="/images/tablet-screen.png" alt="Une tablette Android utilisée comme écran étendu d'un Mac, avec deux fenêtres d'app" preload sizes="(max-width: 768px) 45vw, 520px" />
             </motion.div>
           </motion.div>
 

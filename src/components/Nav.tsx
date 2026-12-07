@@ -41,8 +41,8 @@ export function Nav() {
           : "border-b border-transparent bg-transparent"
       }`}
     >
-      <nav aria-label="Main" className="mx-auto flex h-12 max-w-[1080px] items-center justify-between px-5 text-yd-text md:h-[52px]">
-        <a href="#top" aria-label="YOYO DISPLAY — home" className="rounded-md transition-opacity hover:opacity-80" onClick={() => setOpen(false)}>
+      <nav aria-label="Navigation principale" className="mx-auto flex h-12 max-w-[1080px] items-center justify-between px-5 text-yd-text md:h-[52px]">
+        <a href="#top" aria-label="YOYO DISPLAY — accueil" className="rounded-md transition-opacity hover:opacity-80" onClick={() => setOpen(false)}>
           <Logo />
         </a>
 
@@ -58,15 +58,15 @@ export function Nav() {
 
         <div className="flex items-center gap-1">
           <a
-            href="#download"
+            href="#telechargement"
             className="rounded-full bg-accent-strong px-3.5 py-1.5 text-[12.5px] font-medium text-white transition-[background-color,transform] duration-200 hover:bg-accent-hover active:scale-[0.97]"
           >
-            Download
+            Télécharger
           </a>
           <button
             type="button"
             className="-mr-2 grid h-11 w-11 place-items-center rounded-full md:hidden"
-            aria-label={open ? "Close menu" : "Open menu"}
+            aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
             aria-expanded={open}
             aria-controls="mobile-menu"
             onClick={() => setOpen((o) => !o)}
@@ -90,7 +90,7 @@ export function Nav() {
             className="h-[calc(100dvh-3rem-env(safe-area-inset-top))] overflow-y-auto bg-black/90 backdrop-blur-xl md:hidden"
           >
             <ul className="px-8 pb-10 pt-6">
-              {[...site.nav, { label: "Download", href: "#download" }].map((item, i) => (
+              {[...site.nav, { label: "Télécharger", href: "#telechargement" }].map((item, i) => (
                 <motion.li
                   key={item.href}
                   initial={{ opacity: 0, y: -8 }}

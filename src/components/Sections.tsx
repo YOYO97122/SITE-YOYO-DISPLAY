@@ -10,22 +10,22 @@ import { Reveal } from "./Reveal";
 
 export function Overview() {
   return (
-    <section id="overview" className="relative bg-black px-6 py-24 text-yd-text md:py-40">
+    <section id="presentation" className="relative bg-black px-6 py-24 text-yd-text md:py-40">
       <div className="mx-auto max-w-[980px] text-center">
         <Reveal>
-          <p className="text-[17px] font-semibold text-accent">Overview</p>
+          <p className="text-[17px] font-semibold text-accent">Présentation</p>
         </Reveal>
         <Reveal delay={0.05}>
           <h2 className="mt-3 text-balance text-[36px] font-semibold leading-[1.08] tracking-[-0.02em] md:text-[56px]">
-            One computer. One tablet.
+            Un ordinateur. Une tablette.
             <br />
-            <span className="text-yd-text-2">One bigger desk.</span>
+            <span className="text-yd-text-2">Un bureau plus grand.</span>
           </h2>
         </Reveal>
         <Reveal delay={0.1}>
           <p className="mx-auto mt-6 max-w-[640px] text-pretty text-[17px] leading-[1.5] text-yd-text-2 md:text-[21px]">
-            YOYO DISPLAY makes your Android tablet a true extension of your Mac or Windows PC. Drag a window across, keep your notes or
-            your music beside your work, and give every app the room it deserves.
+            YOYO DISPLAY fait de votre tablette Android un vrai prolongement de votre Mac ou de votre PC Windows. Glissez-y une fenêtre,
+            gardez vos notes ou votre musique à côté de votre travail, et donnez à chaque app la place qu&apos;elle mérite.
           </p>
         </Reveal>
       </div>
@@ -38,13 +38,13 @@ export function Overview() {
           />
           <Tablet
             src="/images/tablet-screen.png"
-            alt="Extended desktop on a tablet with Notes and Music windows, connected over USB"
+            alt="Bureau étendu sur une tablette avec des fenêtres Notes et Musique, connectée en USB"
             sizes="(max-width: 1100px) 92vw, 1100px"
             className="relative"
           />
         </div>
         <p className="mt-6 text-center text-[14px] text-yd-text-3">
-          Your tablet becomes a real display: windows move onto it just like on any other screen.
+          Votre tablette devient un véritable écran : les fenêtres s&apos;y déplacent comme sur n&apos;importe quel autre moniteur.
         </p>
       </Reveal>
     </section>
@@ -57,8 +57,8 @@ export function Overview() {
 
 const features = [
   {
-    title: "Wireless, on your network.",
-    body: "On the same Wi-Fi, your Mac or PC shows up on the tablet by itself. Tap Connect and you're in.",
+    title: "Sans fil, sur votre réseau.",
+    body: "Sur le même Wi-Fi, votre Mac ou votre PC apparaît tout seul sur la tablette. Touchez Connecter, c'est tout.",
     icon: (
       <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true">
         <path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0" />
@@ -67,8 +67,8 @@ const features = [
     ),
   },
   {
-    title: "USB for the lowest latency.",
-    body: "Plug in a cable when every millisecond counts. The connection switches to USB for the most responsive display.",
+    title: "L'USB pour une latence minimale.",
+    body: "Branchez un câble quand chaque milliseconde compte. La connexion passe en USB pour un affichage le plus réactif possible.",
     icon: (
       <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <path d="M12 3v15M12 3l-2.2 2.8M12 3l2.2 2.8M12 14l-4.5-2.5V9M12 12.5l4.5-2.5V8" />
@@ -79,8 +79,8 @@ const features = [
     ),
   },
   {
-    title: "Paired once. Trusted after.",
-    body: "Enter the 6-digit code shown on your computer the first time. After that, your tablet reconnects without a code.",
+    title: "Appairée une fois. De confiance ensuite.",
+    body: "Saisissez le code à 6 chiffres affiché sur l'ordinateur la première fois. Ensuite, la tablette se reconnecte sans code.",
     icon: (
       <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="5" y="10.5" width="14" height="10" rx="2.5" />
@@ -90,8 +90,8 @@ const features = [
     ),
   },
   {
-    title: "Right where you want it.",
-    body: "Left, right, above or below: choose where your tablet sits in relation to your screen.",
+    title: "Exactement où vous voulez.",
+    body: "À gauche, à droite, au-dessus ou en dessous : choisissez où se place la tablette par rapport à votre écran.",
     icon: (
       <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="3" y="7" width="11" height="8" rx="1.5" />
@@ -104,12 +104,12 @@ const features = [
 
 export function Features() {
   return (
-    <section id="features" className="relative bg-yd-night px-6 py-24 text-yd-text md:py-36">
+    <section id="fonctionnalites" className="relative bg-yd-night px-6 py-24 text-yd-text md:py-36">
       <div className="mx-auto max-w-[1080px]">
         <Reveal>
-          <p className="text-[17px] font-semibold text-accent">Features</p>
+          <p className="text-[17px] font-semibold text-accent">Fonctionnalités</p>
           <h2 className="mt-3 max-w-[720px] text-balance text-[36px] font-semibold leading-[1.08] tracking-[-0.02em] md:text-[56px]">
-            Simple by design. <span className="text-yd-text-2">Powerful in use.</span>
+            Simple par nature. <span className="text-yd-text-2">Puissant à l&apos;usage.</span>
           </h2>
         </Reveal>
 
@@ -132,18 +132,18 @@ export function Features() {
           <div className="grid overflow-hidden rounded-[28px] border border-white/[0.06] bg-yd-surface md:grid-cols-2">
             <div className="p-8 md:p-12">
               <h3 className="text-[26px] font-semibold leading-tight tracking-[-0.01em] md:text-[32px]">
-                One app, everywhere. <span className="text-gradient">One experience.</span>
+                Une app, partout. <span className="text-gradient">Une seule expérience.</span>
               </h3>
               <p className="mt-4 text-[16px] leading-[1.55] text-yd-text-2 md:text-[17px]">
-                Native apps for macOS and Windows create the extra display. The Android app shows it on your tablet. Same
-                look, same words, same steps everywhere.
+                Les apps natives pour macOS et Windows créent l&apos;écran supplémentaire. L&apos;app Android l&apos;affiche sur votre tablette.
+                Même look, mêmes mots, mêmes étapes partout.
               </p>
             </div>
             <div className="relative min-h-[240px] bg-gradient-to-br from-[#191a3a] to-yd-bg md:min-h-[320px]">
               <div className="absolute bottom-0 left-6 right-0 top-6 overflow-hidden rounded-tl-2xl shadow-[0_20px_60px_rgba(0,0,0,0.5)] ring-1 ring-white/10 md:left-10 md:top-10">
                 <Image
                   src="/images/mac-real.png"
-                  alt="The real YOYO DISPLAY app for Mac, waiting for a tablet with a 6-digit pairing code"
+                  alt="La vraie app YOYO DISPLAY pour Mac, en attente d'une tablette avec un code d'appairage à 6 chiffres"
                   fill
                   sizes="(max-width: 768px) 100vw, 540px"
                   className="object-cover object-left-top"
@@ -174,16 +174,16 @@ function MiniLaptop({ chip }: { chip: string }) {
 
 export function Compatibility() {
   return (
-    <section id="compatibility" className="bg-paper px-6 py-24 text-ink md:py-36">
+    <section id="compatibilite" className="bg-paper px-6 py-24 text-ink md:py-36">
       <div className="mx-auto max-w-[1080px]">
         <Reveal className="text-center">
-          <p className="text-[17px] font-semibold text-accent-strong">Compatibility</p>
+          <p className="text-[17px] font-semibold text-accent-strong">Compatibilité</p>
           <h2 className="mt-3 text-balance text-[36px] font-semibold leading-[1.08] tracking-[-0.02em] md:text-[56px]">
-            Tested on the devices <br className="hidden sm:block" />
-            you work with.
+            Testé sur les appareils <br className="hidden sm:block" />
+            que vous utilisez.
           </h2>
           <p className="mx-auto mt-5 max-w-[600px] text-pretty text-[17px] leading-[1.5] text-mute md:text-[19px]">
-            Every device below has been tested with YOYO DISPLAY. We only list what we have verified.
+            Chaque appareil ci-dessous a été testé avec YOYO DISPLAY. Nous ne listons que ce que nous avons vérifié.
           </p>
         </Reveal>
 
@@ -213,7 +213,7 @@ export function Compatibility() {
                     <svg viewBox="0 0 12 12" className="h-3 w-3" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                       <path d="M2.5 6.2l2.3 2.3 4.7-5" />
                     </svg>
-                    Tested
+                    Testé
                   </span>
                 </div>
               </div>
@@ -226,27 +226,27 @@ export function Compatibility() {
             <div className="flex items-start gap-3 rounded-2xl bg-white/70 p-5 ring-1 ring-black/[0.05]">
               <LaptopIcon className="mt-0.5 h-5 w-5 shrink-0 text-mute" />
               <div>
-                <dt className="font-semibold">Mac requirements</dt>
+                <dt className="font-semibold">Configuration Mac</dt>
                 <dd className="mt-0.5 text-mute">{site.requirements.mac}</dd>
               </div>
             </div>
             <div className="flex items-start gap-3 rounded-2xl bg-white/70 p-5 ring-1 ring-black/[0.05]">
               <MonitorIcon className="mt-0.5 h-5 w-5 shrink-0 text-mute" />
               <div>
-                <dt className="font-semibold">Windows requirements</dt>
+                <dt className="font-semibold">Configuration Windows</dt>
                 <dd className="mt-0.5 text-mute">{site.requirements.windows}</dd>
               </div>
             </div>
             <div className="flex items-start gap-3 rounded-2xl bg-white/70 p-5 ring-1 ring-black/[0.05]">
               <TabletIcon className="mt-0.5 h-5 w-5 shrink-0 text-mute" />
               <div>
-                <dt className="font-semibold">Tablet requirements</dt>
+                <dt className="font-semibold">Configuration tablette</dt>
                 <dd className="mt-0.5 text-mute">{site.requirements.android}</dd>
               </div>
             </div>
           </dl>
           <p className="mt-6 text-center text-[13px] text-mute">
-            Other models — including PCs with AMD or Intel graphics — haven&apos;t been tested yet. This list grows as we verify new devices.
+            Les autres modèles, dont les PC avec carte graphique AMD ou Intel, n&apos;ont pas encore été testés. Cette liste s&apos;allonge à mesure que nous vérifions de nouveaux appareils.
           </p>
         </Reveal>
       </div>
@@ -284,26 +284,26 @@ function InstallIllustration() {
 const steps = [
   {
     n: "01",
-    title: "Install",
-    text: "Install YOYO DISPLAY on your Mac or Windows PC.",
+    title: "Installez",
+    text: "Installez YOYO DISPLAY sur votre Mac ou votre PC Windows.",
     art: <InstallIllustration />,
   },
   {
     n: "02",
-    title: "Connect",
-    text: "Open the Android application and connect your devices.",
+    title: "Connectez",
+    text: "Ouvrez l'application Android et connectez vos appareils.",
     art: (
       <div className="flex h-full items-center justify-center px-6">
         <div className="w-full max-w-[360px] transition-transform duration-500 ease-yd group-hover:-translate-y-1">
-          <Tablet src="/images/tablet-app.png" alt="The real YOYO DISPLAY Android app listing the Macs found on Wi-Fi, with USB and manual connection options" sizes="360px" />
+          <Tablet src="/images/tablet-app.png" alt="La vraie app Android YOYO DISPLAY listant les Mac trouvés en Wi-Fi, avec la connexion USB et l'adresse manuelle" sizes="360px" />
         </div>
       </div>
     ),
   },
   {
     n: "03",
-    title: "Extend",
-    text: "Enjoy your extended workspace.",
+    title: "Étendez",
+    text: "Profitez de votre espace de travail agrandi.",
     art: (
       <div className="relative flex h-full items-center justify-center px-4">
         <div className="relative w-full max-w-[380px] transition-transform duration-500 ease-yd group-hover:-translate-y-1">
@@ -321,12 +321,12 @@ const steps = [
 
 export function HowItWorks() {
   return (
-    <section id="how-it-works" className="bg-black px-6 py-24 text-yd-text md:py-36">
+    <section id="fonctionnement" className="bg-black px-6 py-24 text-yd-text md:py-36">
       <div className="mx-auto max-w-[1080px]">
         <Reveal className="text-center">
-          <p className="text-[17px] font-semibold text-accent">How it works</p>
+          <p className="text-[17px] font-semibold text-accent">Fonctionnement</p>
           <h2 className="mt-3 text-balance text-[36px] font-semibold leading-[1.08] tracking-[-0.02em] md:text-[56px]">
-            Three steps. <span className="text-yd-text-2">That&apos;s it.</span>
+            Trois étapes. <span className="text-yd-text-2">C&apos;est tout.</span>
           </h2>
         </Reveal>
 

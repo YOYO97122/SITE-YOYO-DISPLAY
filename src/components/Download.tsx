@@ -36,7 +36,7 @@ function DownloadCard({ target }: { target: DownloadTarget }) {
             aria-disabled="true"
             className="inline-flex min-h-12 cursor-not-allowed items-center gap-2 rounded-full bg-white/[0.06] px-7 text-[17px] font-medium text-yd-text-3 ring-1 ring-white/10"
           >
-            Coming soon
+            Bientôt disponible
           </span>
         )}
         <p className="mt-4 text-[13px] text-yd-text-3">
@@ -53,7 +53,7 @@ function DownloadCard({ target }: { target: DownloadTarget }) {
 
 export function Download() {
   return (
-    <section id="download" className="relative overflow-hidden bg-black px-6 py-24 text-yd-text md:py-40">
+    <section id="telechargement" className="relative overflow-hidden bg-black px-6 py-24 text-yd-text md:py-40">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute left-1/2 top-0 h-[600px] w-[1200px] max-w-[160vw] -translate-x-1/2 bg-[radial-gradient(closest-side,rgba(139,61,255,0.25),rgba(58,123,255,0.1)_55%,transparent)]"
@@ -63,17 +63,17 @@ export function Download() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/logo.jpg" alt="" width={88} height={88} className="mx-auto h-[72px] w-[72px] rounded-[18px] md:h-[88px] md:w-[88px] md:rounded-[22px]" />
           <h2 className="mt-8 text-balance text-[40px] font-semibold leading-[1.05] tracking-[-0.025em] md:text-[64px]">
-            Your second screen <br className="hidden sm:block" />
-            <span className="text-gradient">starts here.</span>
+            Votre second écran <br className="hidden sm:block" />
+            <span className="text-gradient">commence ici.</span>
           </h2>
           <p className="mx-auto mt-5 max-w-[520px] text-[17px] leading-[1.5] text-yd-text-2 md:text-[19px]">
-            Get the app for your computer — Mac or Windows — and the app for your tablet. You need both.
+            Prenez l&apos;app pour votre ordinateur (Mac ou Windows) et l&apos;app pour votre tablette. Il vous faut les deux.
           </p>
           {site.releasePage && (
             <p className="mt-4 text-[14px] text-yd-text-3">
-              Early test release.{" "}
+              Version de test anticipée.{" "}
               <a href={site.releasePage} className="text-accent hover:underline" rel="noopener">
-                Release notes &amp; SHA-256 checksums
+                Notes de version et empreintes SHA-256
               </a>
             </p>
           )}
