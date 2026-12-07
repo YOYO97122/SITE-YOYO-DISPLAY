@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     "second screen",
     "extended display",
     "Mac",
+    "Windows",
     "Android tablet",
     "MacBook Pro",
     "Samsung Galaxy Tab",

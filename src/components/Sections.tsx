@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { site } from "@/config/site";
-import { Laptop, Tablet } from "./Devices";
-import { LaptopIcon, TabletIcon } from "./Icons";
+import { Laptop, Monitor, Tablet } from "./Devices";
+import { LaptopIcon, MonitorIcon, TabletIcon } from "./Icons";
 import { Reveal } from "./Reveal";
 
 /* ------------------------------------------------------------------ */
@@ -17,14 +17,14 @@ export function Overview() {
         </Reveal>
         <Reveal delay={0.05}>
           <h2 className="mt-3 text-balance text-[36px] font-semibold leading-[1.08] tracking-[-0.02em] md:text-[56px]">
-            One Mac. One tablet.
+            One computer. One tablet.
             <br />
             <span className="text-yd-text-2">One bigger desk.</span>
           </h2>
         </Reveal>
         <Reveal delay={0.1}>
           <p className="mx-auto mt-6 max-w-[640px] text-pretty text-[17px] leading-[1.5] text-yd-text-2 md:text-[21px]">
-            YOYO DISPLAY makes your Android tablet a true extension of your Mac. Drag a window across, keep your notes or
+            YOYO DISPLAY makes your Android tablet a true extension of your Mac or Windows PC. Drag a window across, keep your notes or
             your music beside your work, and give every app the room it deserves.
           </p>
         </Reveal>
@@ -58,7 +58,7 @@ export function Overview() {
 const features = [
   {
     title: "Wireless, on your network.",
-    body: "On the same Wi-Fi, your Mac shows up on the tablet by itself. Tap Connect and you're in.",
+    body: "On the same Wi-Fi, your Mac or PC shows up on the tablet by itself. Tap Connect and you're in.",
     icon: (
       <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true">
         <path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0" />
@@ -80,7 +80,7 @@ const features = [
   },
   {
     title: "Paired once. Trusted after.",
-    body: "Enter the 6-digit code shown on your Mac the first time. After that, your tablet reconnects without a code.",
+    body: "Enter the 6-digit code shown on your computer the first time. After that, your tablet reconnects without a code.",
     icon: (
       <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="5" y="10.5" width="14" height="10" rx="2.5" />
@@ -91,7 +91,7 @@ const features = [
   },
   {
     title: "Right where you want it.",
-    body: "Left, right, above or below: choose where your tablet sits in relation to your Mac.",
+    body: "Left, right, above or below: choose where your tablet sits in relation to your screen.",
     icon: (
       <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="3" y="7" width="11" height="8" rx="1.5" />
@@ -132,11 +132,11 @@ export function Features() {
           <div className="grid overflow-hidden rounded-[28px] border border-white/[0.06] bg-yd-surface md:grid-cols-2">
             <div className="p-8 md:p-12">
               <h3 className="text-[26px] font-semibold leading-tight tracking-[-0.01em] md:text-[32px]">
-                Two apps. <span className="text-gradient">One experience.</span>
+                One app, everywhere. <span className="text-gradient">One experience.</span>
               </h3>
               <p className="mt-4 text-[16px] leading-[1.55] text-yd-text-2 md:text-[17px]">
-                A native macOS app creates the extra display. The Android app shows it on your tablet. Same look, same
-                words, same steps on both sides.
+                Native apps for macOS and Windows create the extra display. The Android app shows it on your tablet. Same
+                look, same words, same steps everywhere.
               </p>
             </div>
             <div className="relative min-h-[240px] bg-gradient-to-br from-[#191a3a] to-yd-bg md:min-h-[320px]">
@@ -187,20 +187,24 @@ export function Compatibility() {
           </p>
         </Reveal>
 
-        <ul className="mt-14 grid gap-5 sm:grid-cols-3 md:mt-20">
+        <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4 md:mt-20">
           {site.compatibility.map((d, i) => (
             <Reveal as="li" key={`${d.name}-${d.detail}`} delay={0.08 * i}>
               <div className="flex h-full flex-col overflow-hidden rounded-[28px] bg-white shadow-[0_2px_24px_-12px_rgba(0,0,0,0.15)] transition-[transform,box-shadow] duration-300 ease-yd hover:-translate-y-1 hover:shadow-[0_24px_50px_-24px_rgba(0,0,0,0.3)]">
                 <div className="flex aspect-[4/3] items-center justify-center bg-gradient-to-b from-[#16182a] to-[#0b0c1a] px-6 pt-6">
                   {d.kind === "mac" ? (
                     <MiniLaptop chip={d.detail} />
+                  ) : d.kind === "pc" ? (
+                    <div className="w-[80%]">
+                      <Monitor src="/images/mac-app.png" />
+                    </div>
                   ) : (
                     <div className="w-[86%]">
                       <Tablet src="/images/tablet-screen.png" alt="" sizes="300px" />
                     </div>
                   )}
                 </div>
-                <div className="flex flex-1 items-start justify-between gap-4 p-6">
+                <div className="flex flex-1 flex-col-reverse items-start gap-3 p-6">
                   <div>
                     <h3 className="text-[19px] font-semibold tracking-[-0.01em]">{d.name}</h3>
                     <p className="mt-1 text-[15px] text-mute">{d.detail}</p>
@@ -218,12 +222,19 @@ export function Compatibility() {
         </ul>
 
         <Reveal delay={0.1}>
-          <dl className="mx-auto mt-12 grid max-w-[760px] gap-4 text-[15px] sm:grid-cols-2">
+          <dl className="mx-auto mt-12 grid max-w-[1000px] gap-4 text-[15px] md:grid-cols-3">
             <div className="flex items-start gap-3 rounded-2xl bg-white/70 p-5 ring-1 ring-black/[0.05]">
               <LaptopIcon className="mt-0.5 h-5 w-5 shrink-0 text-mute" />
               <div>
                 <dt className="font-semibold">Mac requirements</dt>
                 <dd className="mt-0.5 text-mute">{site.requirements.mac}</dd>
+              </div>
+            </div>
+            <div className="flex items-start gap-3 rounded-2xl bg-white/70 p-5 ring-1 ring-black/[0.05]">
+              <MonitorIcon className="mt-0.5 h-5 w-5 shrink-0 text-mute" />
+              <div>
+                <dt className="font-semibold">Windows requirements</dt>
+                <dd className="mt-0.5 text-mute">{site.requirements.windows}</dd>
               </div>
             </div>
             <div className="flex items-start gap-3 rounded-2xl bg-white/70 p-5 ring-1 ring-black/[0.05]">
@@ -235,7 +246,7 @@ export function Compatibility() {
             </div>
           </dl>
           <p className="mt-6 text-center text-[13px] text-mute">
-            Other models haven&apos;t been tested yet. This list grows as we verify new devices.
+            Other models — including PCs with AMD or Intel graphics — haven&apos;t been tested yet. This list grows as we verify new devices.
           </p>
         </Reveal>
       </div>
@@ -274,7 +285,7 @@ const steps = [
   {
     n: "01",
     title: "Install",
-    text: "Install YOYO DISPLAY on your Mac.",
+    text: "Install YOYO DISPLAY on your Mac or Windows PC.",
     art: <InstallIllustration />,
   },
   {
@@ -284,7 +295,7 @@ const steps = [
     art: (
       <div className="flex h-full items-center justify-center px-6">
         <div className="w-full max-w-[360px] transition-transform duration-500 ease-yd group-hover:-translate-y-1">
-          <Tablet src="/images/tablet-found.png" alt="The Android app listing nearby Macs with a Connect button" sizes="360px" />
+          <Tablet src="/images/tablet-found.png" alt="The Android app listing nearby computers with a Connect button" sizes="360px" />
         </div>
       </div>
     ),

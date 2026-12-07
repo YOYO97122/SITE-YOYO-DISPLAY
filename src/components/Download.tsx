@@ -1,21 +1,21 @@
 import { site, type DownloadTarget } from "@/config/site";
-import { AndroidIcon, DownloadIcon, MacOSIcon } from "./Icons";
+import { AndroidIcon, DownloadIcon, MacOSIcon, WindowsPCIcon } from "./Icons";
 import { Reveal } from "./Reveal";
 
 function DownloadCard({ target }: { target: DownloadTarget }) {
   const available = Boolean(target.url);
-  const Icon = target.platform === "mac" ? MacOSIcon : AndroidIcon;
+  const Icon = { mac: MacOSIcon, windows: WindowsPCIcon, android: AndroidIcon }[target.platform];
 
   return (
-    <div className="group relative flex h-full flex-col overflow-hidden rounded-[32px] border border-white/[0.08] bg-gradient-to-b from-yd-surface to-yd-bg p-8 text-center transition-[border-color,transform] duration-300 ease-yd hover:-translate-y-1 hover:border-white/15 md:p-12">
+    <div className="group relative flex h-full flex-col overflow-hidden rounded-[32px] border border-white/[0.08] bg-gradient-to-b from-yd-surface to-yd-bg p-8 text-center transition-[border-color,transform] duration-300 ease-yd hover:-translate-y-1 hover:border-white/15 md:p-12 lg:px-8 lg:py-10">
       <div
         aria-hidden="true"
         className={`pointer-events-none absolute -top-24 left-1/2 h-56 w-[80%] -translate-x-1/2 rounded-full blur-3xl transition-opacity duration-500 group-hover:opacity-100 ${
-          target.platform === "mac" ? "bg-brand-violet/30" : "bg-[#3ddc84]/20"
+          { mac: "bg-brand-violet/30", windows: "bg-[#4cc2ff]/20", android: "bg-[#3ddc84]/20" }[target.platform]
         } opacity-70`}
       />
       <Icon className="relative mx-auto h-16 w-16 md:h-20 md:w-20" />
-      <h3 className="relative mt-6 text-[24px] font-semibold tracking-[-0.01em] md:text-[30px]">{target.title}</h3>
+      <h3 className="relative mt-6 text-balance text-[24px] font-semibold tracking-[-0.01em] md:text-[28px] lg:text-[24px]">{target.title}</h3>
       <p className="relative mx-auto mt-3 max-w-[400px] flex-1 text-[16px] leading-[1.55] text-yd-text-2 md:text-[17px]">
         {target.description}
       </p>
@@ -64,15 +64,18 @@ export function Download() {
             <span className="text-gradient">starts here.</span>
           </h2>
           <p className="mx-auto mt-5 max-w-[520px] text-[17px] leading-[1.5] text-yd-text-2 md:text-[19px]">
-            Get the app for your Mac and the app for your tablet. You need both.
+            Get the app for your computer — Mac or Windows — and the app for your tablet. You need both.
           </p>
         </Reveal>
 
-        <div className="mt-14 grid gap-5 md:mt-20 md:grid-cols-2">
-          <Reveal delay={0}>
+        <div className="mt-14 grid gap-5 md:mt-20 lg:grid-cols-3">
+          <Reveal delay={0} className="h-full">
             <DownloadCard target={site.downloads.mac} />
           </Reveal>
-          <Reveal delay={0.1}>
+          <Reveal delay={0.08} className="h-full">
+            <DownloadCard target={site.downloads.windows} />
+          </Reveal>
+          <Reveal delay={0.16} className="h-full">
             <DownloadCard target={site.downloads.android} />
           </Reveal>
         </div>

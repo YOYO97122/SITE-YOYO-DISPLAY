@@ -13,7 +13,7 @@ export default function Home() {
     name: site.name,
     description: site.description,
     applicationCategory: "UtilitiesApplication",
-    operatingSystem: "macOS, Android",
+    operatingSystem: "macOS, Windows, Android",
     url: site.url,
   };
 

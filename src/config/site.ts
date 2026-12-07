@@ -10,7 +10,7 @@
 
 export type DownloadTarget = {
   title: string;
-  platform: "mac" | "android";
+  platform: "mac" | "windows" | "android";
   description: string;
   requirements: string;
   /** URL publique du fichier ou de la fiche store. `null` = pas encore disponible. */
@@ -26,7 +26,7 @@ export const site = {
   name: "YOYO DISPLAY",
   tagline: "Your workspace, expanded.",
   description:
-    "YOYO DISPLAY turns your Android tablet into a second screen for your Mac. Install, connect, extend.",
+    "YOYO DISPLAY turns your Android tablet into a second screen for your Mac or Windows PC. Install, connect, extend.",
   /** Domaine de production (sans slash final) — utilisé pour le SEO, sitemap et Open Graph. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yoyodisplay.com",
 
@@ -52,11 +52,21 @@ export const site = {
       version: null,
       cta: "Download for Mac",
     },
+    windows: {
+      title: "YOYO DISPLAY for Windows",
+      platform: "windows",
+      description:
+        "The Windows app adds a real extra display to your PC and streams it to your tablet. Same app, same steps as on Mac.",
+      requirements: "Requires Windows 10 or 11, 64-bit.",
+      url: null,
+      version: null,
+      cta: "Download for Windows",
+    },
     android: {
       title: "YOYO DISPLAY for Android",
       platform: "android",
       description:
-        "The Android app turns your tablet into a crisp second screen for your Mac. Open it, connect, and start working.",
+        "The Android app turns your tablet into a crisp second screen for your Mac or PC. Open it, connect, and start working.",
       requirements: "Requires Android 8 or later.",
       url: null,
       version: null,
@@ -67,6 +77,7 @@ export const site = {
   /** Configuration minimale annoncée (source : partage/LISEZ-MOI.txt de l'app). */
   requirements: {
     mac: "Apple silicon (M1 or later) · macOS 14 or later",
+    windows: "Windows 10 or 11 · 64-bit",
     android: "Android 8 or later",
   },
 
@@ -74,6 +85,8 @@ export const site = {
   compatibility: [
     { name: "MacBook Pro", detail: "Apple M3", kind: "mac" as const },
     { name: "MacBook Pro", detail: "Apple M4", kind: "mac" as const },
+    // Source : docs/windows/PHASE3_APP.md — vérifié sur un PC avec GeForce GTX 1650 (AMD/Intel non testés).
+    { name: "Windows PC", detail: "NVIDIA GeForce GTX 1650", kind: "pc" as const },
     { name: "Samsung Galaxy Tab", detail: "Android tablet", kind: "tablet" as const },
   ],
 
@@ -81,17 +94,22 @@ export const site = {
     {
       question: "What is YOYO DISPLAY?",
       answer:
-        "YOYO DISPLAY is a pair of apps — one for macOS, one for Android — that turns your Android tablet into an extended display for your Mac.",
+        "YOYO DISPLAY turns your Android tablet into an extended display for your computer. Install the app on your Mac or Windows PC, and the companion app on your tablet.",
     },
     {
       question: "How does it work?",
       answer:
-        "Install YOYO DISPLAY on your Mac, open the Android app on your tablet and connect the two. Your Mac then sees the tablet as an additional screen you can drag windows onto.",
+        "Install YOYO DISPLAY on your Mac or PC, open the Android app on your tablet and connect the two. Your computer then sees the tablet as an additional screen you can drag windows onto.",
     },
     {
       question: "Which Macs are compatible?",
       answer:
         "YOYO DISPLAY has been tested on MacBook Pro with Apple M3 and Apple M4. Other Macs have not been tested yet.",
+    },
+    {
+      question: "Which Windows PCs are compatible?",
+      answer:
+        "YOYO DISPLAY for Windows requires Windows 10 or 11 (64-bit). It has been tested on a PC with NVIDIA GeForce GTX 1650 graphics. PCs with AMD or Intel graphics have not been tested yet.",
     },
     {
       question: "Which Android tablets are compatible?",
@@ -101,18 +119,18 @@ export const site = {
     {
       question: "Can I connect using Wi-Fi?",
       answer:
-        "Yes. Put your Mac and your tablet on the same Wi-Fi network: your Mac appears in the tablet app. Tap Connect, then enter the 6-digit code shown on your Mac. A paired tablet reconnects without a code.",
+        "Yes. Put your computer and your tablet on the same Wi-Fi network: your computer appears in the tablet app. Tap Connect, then enter the 6-digit code shown on your Mac or PC. A paired tablet reconnects without a code.",
     },
     {
       question: "Can I connect using USB?",
       answer:
-        "Yes — and USB gives the lowest latency. Enable USB debugging in the tablet's developer options, plug in the cable, turn on USB connection in the Mac app, then tap Connect via USB on the tablet.",
+        "Yes — and USB gives the lowest latency. Enable USB debugging in the tablet's developer options, plug in the cable, turn on USB connection in the Mac or Windows app, then tap Connect via USB on the tablet.",
     },
     {
       // Source : protocol/PROTOCOL.md (TCP local + Bonjour, ou USB via adb). À confirmer.
       question: "Does it require an Internet connection?",
       answer:
-        "The connection itself is local: your Mac and tablet talk to each other directly over your Wi-Fi network or a USB cable.",
+        "The connection itself is local: your computer and tablet talk to each other directly over your Wi-Fi network or a USB cable.",
     },
     // Réponse à compléter dès qu'elle est confirmée :
     { question: "Is there a subscription?", answer: null },

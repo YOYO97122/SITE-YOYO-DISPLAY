@@ -83,3 +83,22 @@ export function Tablet({ src, alt = "", preload, sizes = "(max-width: 768px) 70v
     </div>
   );
 }
+
+/** Écran de bureau générique (PC Windows), sans marque. */
+export function Monitor({ src, alt = "", sizes = "300px", className = "" }: { src: string; alt?: string; sizes?: string; className?: string }) {
+  return (
+    <div className={`relative w-full ${className}`}>
+      <div className="relative rounded-[1.6%/2.6%] bg-gradient-to-b from-[#34353b] to-[#18191d] p-[1.4%] shadow-[0_30px_60px_-20px_rgba(0,0,0,0.8)]">
+        <div className="wallpaper relative aspect-[16/9] overflow-hidden rounded-[0.6%]">
+          <div className="absolute inset-x-0 bottom-0 z-10 h-[5%] bg-black/45 backdrop-blur-sm" />
+          <div className="absolute inset-x-[8%] bottom-[11%] top-[8%] overflow-hidden rounded-[1.2%] shadow-[0_16px_40px_rgba(0,0,0,0.6)] ring-1 ring-white/10">
+            <Image src={src} alt={alt} fill sizes={sizes} className="object-cover object-top" />
+          </div>
+        </div>
+      </div>
+      {/* Pied */}
+      <div className="mx-auto h-0 w-[12%] bg-gradient-to-b from-[#2a2b30] to-[#4a4b52] pb-[9%]" />
+      <div className="mx-auto h-0 w-[34%] rounded-t-[30%] bg-gradient-to-b from-[#55565c] to-[#2a2b30] pb-[1.6%]" />
+    </div>
+  );
+}

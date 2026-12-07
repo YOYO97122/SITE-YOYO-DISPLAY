@@ -47,7 +47,7 @@ export function Hero() {
           transition={{ duration: 0.9, delay: 0.16, ease }}
           className="mx-auto mt-5 max-w-[560px] text-pretty text-[19px] leading-[1.4] text-yd-text-2 md:text-[23px]"
         >
-          Turn your Android tablet into a second screen for your Mac.
+          Turn your Android tablet into a second screen for your Mac or Windows PC.
         </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 18 }}
